@@ -1,0 +1,4 @@
+interface:
+  display_name: "架构评审与验收"
+  short_description: "按业务链路核对全仓架构，验证问题、追溯回归并判断能否结束改造"
+  default_prompt: "使用 $architecture-audit 对当前仓库做只读架构验收，给出覆盖矩阵、问题证据和是否可以结束改造的结论。"
